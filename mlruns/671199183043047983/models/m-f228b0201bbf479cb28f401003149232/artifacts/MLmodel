@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/Deekshii/OneDrive/Desktop/ML-project-pipeline/mlruns/671199183043047983/models/m-f228b0201bbf479cb28f401003149232/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.9.13
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.20.0
+    model_type: keras
+    save_format: tf
+mlflow_version: 3.1.4
+model_id: m-f228b0201bbf479cb28f401003149232
+model_size_bytes: 53058
+model_uuid: m-f228b0201bbf479cb28f401003149232
+prompts: null
+run_id: 3e37b2e712af4f42bed39aed11ef7e5c
+utc_time_created: '2026-03-11 07:00:58.647443'

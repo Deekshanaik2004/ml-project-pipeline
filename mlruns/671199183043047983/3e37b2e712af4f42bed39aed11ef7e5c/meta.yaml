@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Deekshii/OneDrive/Desktop/ML-project-pipeline/mlruns/671199183043047983/3e37b2e712af4f42bed39aed11ef7e5c/artifacts
+end_time: 1773212464986
+entry_point_name: ''
+experiment_id: '671199183043047983'
+lifecycle_stage: active
+run_id: 3e37b2e712af4f42bed39aed11ef7e5c
+run_name: silent-moth-808
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773212456831
+status: 3
+tags: []
+user_id: Deekshii
